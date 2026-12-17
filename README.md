@@ -1,0 +1,1 @@
+# mercaddigital.com.br
